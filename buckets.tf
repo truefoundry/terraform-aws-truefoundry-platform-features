@@ -40,6 +40,7 @@ module "truefoundry_bucket" {
         kms_master_key_id = var.blob_storage_encryption_key_arn
         sse_algorithm     = var.blob_storage_encryption_algorithm
       }
+      blocked_encryption_types = var.blob_storage_blocked_encryption_types
     }
   }
 

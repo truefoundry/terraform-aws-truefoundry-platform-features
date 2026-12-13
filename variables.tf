@@ -202,6 +202,12 @@ variable "blob_storage_encryption_algorithm" {
   default     = "AES256"
 }
 
+variable "blob_storage_blocked_encryption_types" {
+  description = "Server-side encryption types to block on the default bucket, for example [\"SSE-C\"]. Leave null to keep the provider's existing behaviour."
+  type        = list(string)
+  default     = null
+}
+
 variable "blob_storage_force_destroy" {
   description = "Force destroy for mlfoundry s3 bucket"
   default     = true
